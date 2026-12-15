@@ -1341,5 +1341,277 @@
         "9753": 6
       }
     }
+  ],
+  "2026": [
+    {
+      "transaction_id": "1408474492166012928",
+      "week": 3,
+      "type": "trade",
+      "status": "complete",
+      "consenter_ids": [
+        3,
+        4
+      ],
+      "roster_ids": [
+        3,
+        4
+      ],
+      "participants": [
+        {
+          "roster_id": 3,
+          "owner": "Vishal",
+          "received": [
+            "Ladd McConkey",
+            "Josh Jacobs"
+          ],
+          "gave": [
+            "Saquon Barkley",
+            "Dontayvion Wicks"
+          ],
+          "received_ids": [
+            "11635",
+            "5850"
+          ],
+          "gave_ids": [
+            "4866",
+            "9486"
+          ]
+        },
+        {
+          "roster_id": 4,
+          "owner": "Karthik",
+          "received": [
+            "Saquon Barkley",
+            "Dontayvion Wicks"
+          ],
+          "gave": [
+            "Ladd McConkey",
+            "Josh Jacobs"
+          ],
+          "received_ids": [
+            "4866",
+            "9486"
+          ],
+          "gave_ids": [
+            "11635",
+            "5850"
+          ]
+        }
+      ],
+      "draft_picks": [],
+      "created": 1790168996424,
+      "raw_adds": {
+        "11635": 3,
+        "4866": 4,
+        "5850": 3,
+        "9486": 4
+      },
+      "raw_drops": {
+        "11635": 4,
+        "4866": 3,
+        "5850": 4,
+        "9486": 3
+      }
+    },
+    {
+      "transaction_id": "1418116224826494976",
+      "week": 6,
+      "type": "trade",
+      "status": "complete",
+      "consenter_ids": [
+        1,
+        2
+      ],
+      "roster_ids": [
+        1,
+        2
+      ],
+      "participants": [
+        {
+          "roster_id": 1,
+          "owner": "Avi",
+          "received": [],
+          "gave": [
+            "Davante Adams"
+          ],
+          "received_ids": [],
+          "gave_ids": [
+            "2133"
+          ]
+        },
+        {
+          "roster_id": 2,
+          "owner": "Rajat",
+          "received": [
+            "Davante Adams"
+          ],
+          "gave": [],
+          "received_ids": [
+            "2133"
+          ],
+          "gave_ids": []
+        }
+      ],
+      "draft_picks": [
+        {
+          "round": 14,
+          "league_id": null,
+          "season": "2027",
+          "roster_id": 1,
+          "owner_id": 2,
+          "previous_owner_id": 1
+        },
+        {
+          "round": 9,
+          "league_id": null,
+          "season": "2027",
+          "roster_id": 2,
+          "owner_id": 1,
+          "previous_owner_id": 2
+        }
+      ],
+      "created": 1792467764626,
+      "raw_adds": {
+        "2133": 2
+      },
+      "raw_drops": {
+        "2133": 1
+      }
+    },
+    {
+      "transaction_id": "1421687800968785920",
+      "week": 8,
+      "type": "trade",
+      "status": "complete",
+      "consenter_ids": [
+        3,
+        8
+      ],
+      "roster_ids": [
+        3,
+        8
+      ],
+      "participants": [
+        {
+          "roster_id": 3,
+          "owner": "Vishal",
+          "received": [
+            "Luther Burden III",
+            "Trey McBride"
+          ],
+          "gave": [
+            "Brock Bowers",
+            "Chase Brown"
+          ],
+          "received_ids": [
+            "12519",
+            "8130"
+          ],
+          "gave_ids": [
+            "11604",
+            "9224"
+          ]
+        },
+        {
+          "roster_id": 8,
+          "owner": "Tanvir",
+          "received": [
+            "Brock Bowers",
+            "Chase Brown"
+          ],
+          "gave": [
+            "Luther Burden III",
+            "Trey McBride"
+          ],
+          "received_ids": [
+            "11604",
+            "9224"
+          ],
+          "gave_ids": [
+            "12519",
+            "8130"
+          ]
+        }
+      ],
+      "draft_picks": [],
+      "created": 1793319294734,
+      "raw_adds": {
+        "11604": 8,
+        "12519": 3,
+        "8130": 3,
+        "9224": 8
+      },
+      "raw_drops": {
+        "11604": 3,
+        "12519": 8,
+        "8130": 8,
+        "9224": 3
+      }
+    },
+    {
+      "transaction_id": "1428910834402205696",
+      "week": 11,
+      "type": "trade",
+      "status": "complete",
+      "consenter_ids": [
+        2,
+        3
+      ],
+      "roster_ids": [
+        2,
+        3
+      ],
+      "participants": [
+        {
+          "roster_id": 2,
+          "owner": "Rajat",
+          "received": [
+            "Bhayshul Tuten"
+          ],
+          "gave": [],
+          "received_ids": [
+            "12490"
+          ],
+          "gave_ids": []
+        },
+        {
+          "roster_id": 3,
+          "owner": "Vishal",
+          "received": [],
+          "gave": [
+            "Bhayshul Tuten"
+          ],
+          "received_ids": [],
+          "gave_ids": [
+            "12490"
+          ]
+        }
+      ],
+      "draft_picks": [
+        {
+          "round": 3,
+          "league_id": null,
+          "season": "2027",
+          "roster_id": 2,
+          "owner_id": 3,
+          "previous_owner_id": 2
+        },
+        {
+          "round": 8,
+          "league_id": null,
+          "season": "2027",
+          "roster_id": 2,
+          "owner_id": 3,
+          "previous_owner_id": 2
+        }
+      ],
+      "created": 1795041400103,
+      "raw_adds": {
+        "12490": 2
+      },
+      "raw_drops": {
+        "12490": 3
+      }
+    }
   ]
 }

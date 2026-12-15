@@ -2014,5 +2014,163 @@
       "https://sleeper.com/leagues/1259726899010080768"
     ],
     "notes": "Backfilled from 2025/almanac.json brackets and 2025 week 16-17 scores; seeds from final regular-season standings"
+  },
+  {
+    "year": 2026,
+    "regular_order": {
+      "Rajat": 1,
+      "Ameya": 2,
+      "Sahith": 3,
+      "Rishab": 4,
+      "Krishna": 5,
+      "Karthik": 6,
+      "Tanvir": 7,
+      "Avi": 8,
+      "Bhuvanesh": 9,
+      "Vishal": 10
+    },
+    "championship": {
+      "bracketType": "championship",
+      "rounds": [
+        {
+          "roundName": "Semifinal",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": 1,
+              "teamA": "Shake n Drake",
+              "ownerA": "Rajat",
+              "scoreA": null,
+              "seedB": 4,
+              "teamB": "",
+              "ownerB": "Rishab",
+              "scoreB": null,
+              "winner": null,
+              "round": "Semifinal"
+            },
+            {
+              "seedA": 2,
+              "teamA": "Jahmyrical makers",
+              "ownerA": "Ameya",
+              "scoreA": null,
+              "seedB": 3,
+              "teamB": "Booty Beaters",
+              "ownerB": "Sahith",
+              "scoreB": null,
+              "winner": null,
+              "round": "Semifinal"
+            }
+          ]
+        },
+        {
+          "roundName": "Championship",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": null,
+              "teamA": null,
+              "ownerA": null,
+              "scoreA": null,
+              "seedB": null,
+              "teamB": null,
+              "ownerB": null,
+              "scoreB": null,
+              "winner": null,
+              "round": "Championship"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": null,
+              "teamA": null,
+              "ownerA": null,
+              "scoreA": null,
+              "seedB": null,
+              "teamB": null,
+              "ownerB": null,
+              "scoreB": null,
+              "winner": null,
+              "round": "3rd Place"
+            }
+          ]
+        }
+      ],
+      "champion": null,
+      "runner_up": null,
+      "third_place": null
+    },
+    "consolation": {
+      "bracketType": "consolation",
+      "rounds": [
+        {
+          "roundName": "Week 16 Consolation",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": 7,
+              "teamA": "Dogshit Baboons",
+              "ownerA": "Tanvir",
+              "scoreA": null,
+              "seedB": 10,
+              "teamB": "Gone in 60 Saquons",
+              "ownerB": "Vishal",
+              "scoreB": null,
+              "winner": null,
+              "round": "Week 16 Consolation"
+            },
+            {
+              "seedA": 8,
+              "teamA": "Laughing Stocks",
+              "ownerA": "Avi",
+              "scoreA": null,
+              "seedB": 9,
+              "teamB": "Live, Laugh, & Lamar",
+              "ownerB": "Bhuvanesh",
+              "scoreB": null,
+              "winner": null,
+              "round": "Week 16 Consolation"
+            }
+          ]
+        },
+        {
+          "roundName": "Week 17 Consolation",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": null,
+              "teamA": null,
+              "ownerA": null,
+              "scoreA": null,
+              "seedB": null,
+              "teamB": null,
+              "ownerB": null,
+              "scoreB": null,
+              "winner": null,
+              "round": "Week 17 Consolation"
+            },
+            {
+              "seedA": null,
+              "teamA": null,
+              "ownerA": null,
+              "scoreA": null,
+              "seedB": null,
+              "teamB": null,
+              "ownerB": null,
+              "scoreB": null,
+              "winner": null,
+              "round": "Week 17 Consolation"
+            }
+          ]
+        }
+      ]
+    },
+    "source_urls": [
+      "https://sleeper.com/leagues/1312125711091240960"
+    ],
+    "notes": "Provisional through Week 14; Week 15 regular-season finale still to play, playoffs Weeks 16-17"
   }
 ]
