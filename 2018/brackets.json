@@ -44,7 +44,7 @@
         ]
       },
       {
-        "roundName": "3rd Place",
+        "roundName": "Final",
         "round": 2,
         "matchups": [
           {
@@ -57,8 +57,14 @@
             "ownerB": "Tanvir",
             "scoreB": 148.38,
             "winner": "Dogshit Baboons",
-            "round": "3rd Place"
-          },
+            "round": "Final"
+          }
+        ]
+      },
+      {
+        "roundName": "3rd Place",
+        "round": 2,
+        "matchups": [
           {
             "seedA": 1,
             "teamA": "kanye2020",
@@ -74,9 +80,9 @@
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "Dogshit Baboons"
+    "champion": "Tanvir",
+    "runner_up": "Avi",
+    "third_place": "Rishab"
   },
   "consolation": {
     "bracketType": "consolation",

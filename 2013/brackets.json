@@ -44,6 +44,24 @@
         ]
       },
       {
+        "roundName": "Final",
+        "round": 2,
+        "matchups": [
+          {
+            "seedA": 1,
+            "teamA": "PremSwag12",
+            "ownerA": "Prem",
+            "scoreA": 94.0,
+            "seedB": 4,
+            "teamB": "Bharat Venkat is a poser",
+            "ownerB": "Rishab",
+            "scoreB": 109.14,
+            "winner": "Bharat Venkat is a poser",
+            "round": "Final"
+          }
+        ]
+      },
+      {
         "roundName": "3rd Place",
         "round": 2,
         "matchups": [
@@ -58,25 +76,13 @@
             "scoreB": 72.42,
             "winner": "Keep Calm and Megatron",
             "round": "3rd Place"
-          },
-          {
-            "seedA": 1,
-            "teamA": "PremSwag12",
-            "ownerA": "Prem",
-            "scoreA": 94.0,
-            "seedB": 4,
-            "teamB": "Bharat Venkat is a poser",
-            "ownerB": "Rishab",
-            "scoreB": 109.14,
-            "winner": "Bharat Venkat is a poser",
-            "round": "3rd Place"
           }
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "Keep Calm and Megatron"
+    "champion": "Rishab",
+    "runner_up": "Prem",
+    "third_place": "Karthik"
   },
   "consolation": {
     "bracketType": "consolation",

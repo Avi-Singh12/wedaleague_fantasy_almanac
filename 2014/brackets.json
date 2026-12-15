@@ -44,7 +44,7 @@
         ]
       },
       {
-        "roundName": "3rd Place",
+        "roundName": "Final",
         "round": 2,
         "matchups": [
           {
@@ -57,8 +57,14 @@
             "ownerB": "Rishab",
             "scoreB": 116.76,
             "winner": "Fear the Beard",
-            "round": "3rd Place"
-          },
+            "round": "Final"
+          }
+        ]
+      },
+      {
+        "roundName": "3rd Place",
+        "round": 2,
+        "matchups": [
           {
             "seedA": 1,
             "teamA": "A Poser is not Bharat Venkat",
@@ -74,9 +80,9 @@
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "Fear the Beard"
+    "champion": "Avi",
+    "runner_up": "Rishab",
+    "third_place": "Karthik"
   },
   "consolation": {
     "bracketType": "consolation",

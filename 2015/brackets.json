@@ -28,11 +28,23 @@
             "scoreB": 152.16,
             "winner": "team sucks ass",
             "round": "Semifinal"
+          },
+          {
+            "seedA": 2,
+            "teamA": "FF  Runner Up",
+            "ownerA": "Karthik",
+            "scoreA": 144.5,
+            "seedB": 5,
+            "teamB": "Arshdeep Throat",
+            "ownerB": "Krishna",
+            "scoreB": 117.9,
+            "winner": "FF  Runner Up",
+            "round": "Semifinal"
           }
         ]
       },
       {
-        "roundName": "3rd Place",
+        "roundName": "Final",
         "round": 2,
         "matchups": [
           {
@@ -45,14 +57,32 @@
             "ownerB": "Karthik",
             "scoreB": 98.78,
             "winner": "team sucks ass",
+            "round": "Final"
+          }
+        ]
+      },
+      {
+        "roundName": "3rd Place",
+        "round": 2,
+        "matchups": [
+          {
+            "seedA": 1,
+            "teamA": "More Probable Than Not",
+            "ownerA": "Avi",
+            "scoreA": 56.0,
+            "seedB": 5,
+            "teamB": "Arshdeep Throat",
+            "ownerB": "Krishna",
+            "scoreB": 97.74,
+            "winner": "Arshdeep Throat",
             "round": "3rd Place"
           }
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "team sucks ass"
+    "champion": "Rishab",
+    "runner_up": "Karthik",
+    "third_place": "Krishna"
   },
   "consolation": {
     "bracketType": "consolation",
@@ -61,18 +91,6 @@
         "roundName": "Week 15 Consolation",
         "round": 1,
         "matchups": [
-          {
-            "seedA": 2,
-            "teamA": "FF  Runner Up",
-            "ownerA": "Karthik",
-            "scoreA": 144.5,
-            "seedB": 5,
-            "teamB": "Arshdeep Throat",
-            "ownerB": "Krishna",
-            "scoreB": 117.9,
-            "winner": "FF  Runner Up",
-            "round": "Week 15 Consolation"
-          },
           {
             "seedA": 6,
             "teamA": "GettinBuckets",
@@ -103,18 +121,6 @@
         "roundName": "Week 16 Consolation",
         "round": 1,
         "matchups": [
-          {
-            "seedA": 1,
-            "teamA": "More Probable Than Not",
-            "ownerA": "Avi",
-            "scoreA": 56.0,
-            "seedB": 5,
-            "teamB": "Arshdeep Throat",
-            "ownerB": "Krishna",
-            "scoreB": 97.74,
-            "winner": "Arshdeep Throat",
-            "round": "Week 16 Consolation"
-          },
           {
             "seedA": 8,
             "teamA": "The Dream Team",

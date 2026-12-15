@@ -44,6 +44,24 @@
         ]
       },
       {
+        "roundName": "Final",
+        "round": 2,
+        "matchups": [
+          {
+            "seedA": 4,
+            "teamA": "Haskins Robbins",
+            "ownerA": "Tarun",
+            "scoreA": 113.76,
+            "seedB": 3,
+            "teamB": "I am Trash",
+            "ownerB": "Krishna",
+            "scoreB": 128.42,
+            "winner": "I am Trash",
+            "round": "Final"
+          }
+        ]
+      },
+      {
         "roundName": "3rd Place",
         "round": 2,
         "matchups": [
@@ -58,25 +76,13 @@
             "scoreB": 91.4,
             "winner": "More Probable Than Not",
             "round": "3rd Place"
-          },
-          {
-            "seedA": 4,
-            "teamA": "Haskins Robbins",
-            "ownerA": "Tarun",
-            "scoreA": 113.76,
-            "seedB": 3,
-            "teamB": "I am Trash",
-            "ownerB": "Krishna",
-            "scoreB": 128.42,
-            "winner": "I am Trash",
-            "round": "3rd Place"
           }
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "More Probable Than Not"
+    "champion": "Krishna",
+    "runner_up": "Tarun",
+    "third_place": "Avi"
   },
   "consolation": {
     "bracketType": "consolation",

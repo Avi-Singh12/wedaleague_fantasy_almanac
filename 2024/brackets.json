@@ -46,7 +46,7 @@
         ]
       },
       {
-        "roundName": "3rd Place",
+        "roundName": "Final",
         "round": 2,
         "matchups": [
           {
@@ -59,8 +59,14 @@
             "ownerB": "Avi",
             "scoreB": 145.16,
             "winner": "Medve-W",
-            "round": "3rd Place"
-          },
+            "round": "Final"
+          }
+        ]
+      },
+      {
+        "roundName": "3rd Place",
+        "round": 2,
+        "matchups": [
           {
             "seedA": 3,
             "teamA": "Booty Eaters",
@@ -76,9 +82,9 @@
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "Medve-W"
+    "champion": "Bhuvanesh",
+    "runner_up": "Avi",
+    "third_place": "Sahith"
   },
   "consolation": {
     "bracketType": "consolation",

@@ -46,6 +46,24 @@
         ]
       },
       {
+        "roundName": "Final",
+        "round": 2,
+        "matchups": [
+          {
+            "seedA": 2,
+            "teamA": "ra-him must-start",
+            "ownerA": "Rajat",
+            "scoreA": 92.86,
+            "seedB": 1,
+            "teamB": "Booty Eaters",
+            "ownerB": "Sahith",
+            "scoreB": 135.64,
+            "winner": "Booty Eaters",
+            "round": "Final"
+          }
+        ]
+      },
+      {
         "roundName": "3rd Place",
         "round": 2,
         "matchups": [
@@ -60,25 +78,13 @@
             "scoreB": 78.84,
             "winner": "Dogshit Baboons",
             "round": "3rd Place"
-          },
-          {
-            "seedA": 2,
-            "teamA": "ra-him must-start",
-            "ownerA": "Rajat",
-            "scoreA": 92.86,
-            "seedB": 1,
-            "teamB": "Booty Eaters",
-            "ownerB": "Sahith",
-            "scoreB": 135.64,
-            "winner": "Booty Eaters",
-            "round": "3rd Place"
           }
         ]
       }
     ],
-    "champion": null,
-    "runner_up": null,
-    "third_place": "Dogshit Baboons"
+    "champion": "Sahith",
+    "runner_up": "Rajat",
+    "third_place": "Tanvir"
   },
   "consolation": {
     "bracketType": "consolation",

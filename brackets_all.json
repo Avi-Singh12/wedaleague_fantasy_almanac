@@ -45,6 +45,24 @@
           ]
         },
         {
+          "roundName": "Final",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 1,
+              "teamA": "PremSwag12",
+              "ownerA": "Prem",
+              "scoreA": 94.0,
+              "seedB": 4,
+              "teamB": "Bharat Venkat is a poser",
+              "ownerB": "Rishab",
+              "scoreB": 109.14,
+              "winner": "Bharat Venkat is a poser",
+              "round": "Final"
+            }
+          ]
+        },
+        {
           "roundName": "3rd Place",
           "round": 2,
           "matchups": [
@@ -59,25 +77,13 @@
               "scoreB": 72.42,
               "winner": "Keep Calm and Megatron",
               "round": "3rd Place"
-            },
-            {
-              "seedA": 1,
-              "teamA": "PremSwag12",
-              "ownerA": "Prem",
-              "scoreA": 94.0,
-              "seedB": 4,
-              "teamB": "Bharat Venkat is a poser",
-              "ownerB": "Rishab",
-              "scoreB": 109.14,
-              "winner": "Bharat Venkat is a poser",
-              "round": "3rd Place"
             }
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "Keep Calm and Megatron"
+      "champion": "Rishab",
+      "runner_up": "Prem",
+      "third_place": "Karthik"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -198,7 +204,7 @@
           ]
         },
         {
-          "roundName": "3rd Place",
+          "roundName": "Final",
           "round": 2,
           "matchups": [
             {
@@ -211,8 +217,14 @@
               "ownerB": "Rishab",
               "scoreB": 116.76,
               "winner": "Fear the Beard",
-              "round": "3rd Place"
-            },
+              "round": "Final"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
             {
               "seedA": 1,
               "teamA": "A Poser is not Bharat Venkat",
@@ -228,9 +240,9 @@
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "Fear the Beard"
+      "champion": "Avi",
+      "runner_up": "Rishab",
+      "third_place": "Karthik"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -335,11 +347,23 @@
               "scoreB": 152.16,
               "winner": "team sucks ass",
               "round": "Semifinal"
+            },
+            {
+              "seedA": 2,
+              "teamA": "FF  Runner Up",
+              "ownerA": "Karthik",
+              "scoreA": 144.5,
+              "seedB": 5,
+              "teamB": "Arshdeep Throat",
+              "ownerB": "Krishna",
+              "scoreB": 117.9,
+              "winner": "FF  Runner Up",
+              "round": "Semifinal"
             }
           ]
         },
         {
-          "roundName": "3rd Place",
+          "roundName": "Final",
           "round": 2,
           "matchups": [
             {
@@ -352,14 +376,32 @@
               "ownerB": "Karthik",
               "scoreB": 98.78,
               "winner": "team sucks ass",
+              "round": "Final"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 1,
+              "teamA": "More Probable Than Not",
+              "ownerA": "Avi",
+              "scoreA": 56.0,
+              "seedB": 5,
+              "teamB": "Arshdeep Throat",
+              "ownerB": "Krishna",
+              "scoreB": 97.74,
+              "winner": "Arshdeep Throat",
               "round": "3rd Place"
             }
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "team sucks ass"
+      "champion": "Rishab",
+      "runner_up": "Karthik",
+      "third_place": "Krishna"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -368,18 +410,6 @@
           "roundName": "Week 15 Consolation",
           "round": 1,
           "matchups": [
-            {
-              "seedA": 2,
-              "teamA": "FF  Runner Up",
-              "ownerA": "Karthik",
-              "scoreA": 144.5,
-              "seedB": 5,
-              "teamB": "Arshdeep Throat",
-              "ownerB": "Krishna",
-              "scoreB": 117.9,
-              "winner": "FF  Runner Up",
-              "round": "Week 15 Consolation"
-            },
             {
               "seedA": 6,
               "teamA": "GettinBuckets",
@@ -410,18 +440,6 @@
           "roundName": "Week 16 Consolation",
           "round": 1,
           "matchups": [
-            {
-              "seedA": 1,
-              "teamA": "More Probable Than Not",
-              "ownerA": "Avi",
-              "scoreA": 56.0,
-              "seedB": 5,
-              "teamB": "Arshdeep Throat",
-              "ownerB": "Krishna",
-              "scoreB": 97.74,
-              "winner": "Arshdeep Throat",
-              "round": "Week 16 Consolation"
-            },
             {
               "seedA": 8,
               "teamA": "The Dream Team",
@@ -504,7 +522,7 @@
           ]
         },
         {
-          "roundName": "3rd Place",
+          "roundName": "Final",
           "round": 2,
           "matchups": [
             {
@@ -517,8 +535,14 @@
               "ownerB": "Rishab",
               "scoreB": 85.02,
               "winner": "More Probable Than Not",
-              "round": "3rd Place"
-            },
+              "round": "Final"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
             {
               "seedA": 3,
               "teamA": "Arshdeep Throat",
@@ -534,9 +558,9 @@
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "More Probable Than Not"
+      "champion": "Avi",
+      "runner_up": "Rishab",
+      "third_place": "Krishna"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -657,7 +681,7 @@
           ]
         },
         {
-          "roundName": "3rd Place",
+          "roundName": "Final",
           "round": 2,
           "matchups": [
             {
@@ -670,8 +694,14 @@
               "ownerB": "Bhuvanesh",
               "scoreB": 82.36,
               "winner": "More Probable Than Not",
-              "round": "3rd Place"
-            },
+              "round": "Final"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
             {
               "seedA": 3,
               "teamA": "Dak Sucks Balls",
@@ -687,9 +717,9 @@
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "More Probable Than Not"
+      "champion": "Avi",
+      "runner_up": "Bhuvanesh",
+      "third_place": "Tarun"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -810,7 +840,7 @@
           ]
         },
         {
-          "roundName": "3rd Place",
+          "roundName": "Final",
           "round": 2,
           "matchups": [
             {
@@ -823,8 +853,14 @@
               "ownerB": "Tanvir",
               "scoreB": 148.38,
               "winner": "Dogshit Baboons",
-              "round": "3rd Place"
-            },
+              "round": "Final"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
             {
               "seedA": 1,
               "teamA": "kanye2020",
@@ -840,9 +876,9 @@
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "Dogshit Baboons"
+      "champion": "Tanvir",
+      "runner_up": "Avi",
+      "third_place": "Rishab"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -963,6 +999,24 @@
           ]
         },
         {
+          "roundName": "Final",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 4,
+              "teamA": "Haskins Robbins",
+              "ownerA": "Tarun",
+              "scoreA": 113.76,
+              "seedB": 3,
+              "teamB": "I am Trash",
+              "ownerB": "Krishna",
+              "scoreB": 128.42,
+              "winner": "I am Trash",
+              "round": "Final"
+            }
+          ]
+        },
+        {
           "roundName": "3rd Place",
           "round": 2,
           "matchups": [
@@ -977,25 +1031,13 @@
               "scoreB": 91.4,
               "winner": "More Probable Than Not",
               "round": "3rd Place"
-            },
-            {
-              "seedA": 4,
-              "teamA": "Haskins Robbins",
-              "ownerA": "Tarun",
-              "scoreA": 113.76,
-              "seedB": 3,
-              "teamB": "I am Trash",
-              "ownerB": "Krishna",
-              "scoreB": 128.42,
-              "winner": "I am Trash",
-              "round": "3rd Place"
             }
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "More Probable Than Not"
+      "champion": "Krishna",
+      "runner_up": "Tarun",
+      "third_place": "Avi"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -1273,6 +1315,24 @@
           ]
         },
         {
+          "roundName": "Final",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 2,
+              "teamA": "Diggs-ital",
+              "ownerA": "Rajat",
+              "scoreA": 136.9,
+              "seedB": 3,
+              "teamB": "Medve-W",
+              "ownerB": "Bhuvanesh",
+              "scoreB": 133.9,
+              "winner": "Diggs-ital",
+              "round": "Final"
+            }
+          ]
+        },
+        {
           "roundName": "3rd Place",
           "round": 2,
           "matchups": [
@@ -1287,25 +1347,13 @@
               "scoreB": 118.82,
               "winner": "Laughing Stocks",
               "round": "3rd Place"
-            },
-            {
-              "seedA": 2,
-              "teamA": "Diggs-ital",
-              "ownerA": "Rajat",
-              "scoreA": 136.9,
-              "seedB": 3,
-              "teamB": "Medve-W",
-              "ownerB": "Bhuvanesh",
-              "scoreB": 133.9,
-              "winner": "Diggs-ital",
-              "round": "3rd Place"
             }
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "Laughing Stocks"
+      "champion": "Rajat",
+      "runner_up": "Bhuvanesh",
+      "third_place": "Avi"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -1405,13 +1453,40 @@
               "seedA": 1,
               "teamA": "Booty Eaters",
               "ownerA": "Sahith",
+              "scoreA": 138.6,
+              "seedB": 4,
+              "teamB": "Laughing Stocks",
+              "ownerB": "Avi",
+              "scoreB": 91.16,
+              "winner": "Sahith",
+              "round": "Semifinal",
+              "week": 15
+            },
+            {
+              "seedA": 3,
+              "teamA": "Dogshit Baboons",
+              "ownerA": "Tanvir",
+              "scoreA": 104.2,
+              "seedB": 2,
+              "teamB": "Medve-W",
+              "ownerB": "Bhuvanesh",
+              "scoreB": 89.72,
+              "winner": "Tanvir",
+              "round": "Semifinal",
+              "week": 15
+            },
+            {
+              "seedA": 1,
+              "teamA": "Booty Eaters",
+              "ownerA": "Sahith",
               "scoreA": 121.46,
               "seedB": 4,
               "teamB": "Laughing Stocks",
               "ownerB": "Avi",
               "scoreB": 99.28,
               "winner": "Sahith",
-              "round": "Semifinal"
+              "round": "Semifinal",
+              "week": 16
             },
             {
               "seedA": 2,
@@ -1423,7 +1498,8 @@
               "ownerB": "Tanvir",
               "scoreB": 99.56,
               "winner": "Tanvir",
-              "round": "Semifinal"
+              "round": "Semifinal",
+              "week": 16
             }
           ]
         },
@@ -1472,7 +1548,7 @@
       "bracketType": "consolation",
       "rounds": [
         {
-          "roundName": "Consolation",
+          "roundName": "Week 15 Consolation",
           "round": 1,
           "matchups": [
             {
@@ -1485,7 +1561,7 @@
               "ownerB": "Krishna",
               "scoreB": 116.34,
               "winner": "Wentz Fuckin Sucks",
-              "round": "Week 15"
+              "round": "Week 15 Consolation"
             },
             {
               "seedA": 5,
@@ -1497,7 +1573,7 @@
               "ownerB": "Tarun",
               "scoreB": 107.08,
               "winner": "Haskin for Trouble",
-              "round": "Week 15"
+              "round": "Week 15 Consolation"
             },
             {
               "seedA": 7,
@@ -1509,8 +1585,14 @@
               "ownerB": "Rishab",
               "scoreB": 84.78,
               "winner": "fighting for my life",
-              "round": "Week 15"
-            },
+              "round": "Week 15 Consolation"
+            }
+          ]
+        },
+        {
+          "roundName": "Week 16 Consolation",
+          "round": 1,
+          "matchups": [
             {
               "seedA": 9,
               "teamA": "Im gonna Comm",
@@ -1521,7 +1603,7 @@
               "ownerB": "Krishna",
               "scoreB": 98.46,
               "winner": "Wentz Fuckin Sucks",
-              "round": "Week 16"
+              "round": "Week 16 Consolation"
             },
             {
               "seedA": 7,
@@ -1533,7 +1615,37 @@
               "ownerB": "Rajat",
               "scoreB": 73.8,
               "winner": "fighting for my life",
-              "round": "Week 16"
+              "round": "Week 16 Consolation"
+            }
+          ]
+        },
+        {
+          "roundName": "Week 17 Consolation",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": 5,
+              "teamA": "Diggs-ital",
+              "ownerA": "Rajat",
+              "scoreA": 105.4,
+              "seedB": 9,
+              "teamB": "Im gonna Comm",
+              "ownerB": "Karthik",
+              "scoreB": 66.18,
+              "winner": "Diggs-ital",
+              "round": "Week 17 Consolation"
+            },
+            {
+              "seedA": 7,
+              "teamA": "fighting for my life",
+              "ownerA": "Ameya",
+              "scoreA": 84.48,
+              "seedB": 6,
+              "teamB": "Wentz Fuckin Sucks",
+              "ownerB": "Krishna",
+              "scoreB": 86.72,
+              "winner": "Wentz Fuckin Sucks",
+              "round": "Week 17 Consolation"
             }
           ]
         }
@@ -1595,6 +1707,24 @@
           ]
         },
         {
+          "roundName": "Final",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 2,
+              "teamA": "ra-him must-start",
+              "ownerA": "Rajat",
+              "scoreA": 92.86,
+              "seedB": 1,
+              "teamB": "Booty Eaters",
+              "ownerB": "Sahith",
+              "scoreB": 135.64,
+              "winner": "Booty Eaters",
+              "round": "Final"
+            }
+          ]
+        },
+        {
           "roundName": "3rd Place",
           "round": 2,
           "matchups": [
@@ -1609,25 +1739,13 @@
               "scoreB": 78.84,
               "winner": "Dogshit Baboons",
               "round": "3rd Place"
-            },
-            {
-              "seedA": 2,
-              "teamA": "ra-him must-start",
-              "ownerA": "Rajat",
-              "scoreA": 92.86,
-              "seedB": 1,
-              "teamB": "Booty Eaters",
-              "ownerB": "Sahith",
-              "scoreB": 135.64,
-              "winner": "Booty Eaters",
-              "round": "3rd Place"
             }
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "Dogshit Baboons"
+      "champion": "Sahith",
+      "runner_up": "Rajat",
+      "third_place": "Tanvir"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -1750,7 +1868,7 @@
           ]
         },
         {
-          "roundName": "3rd Place",
+          "roundName": "Final",
           "round": 2,
           "matchups": [
             {
@@ -1763,8 +1881,14 @@
               "ownerB": "Avi",
               "scoreB": 145.16,
               "winner": "Medve-W",
-              "round": "3rd Place"
-            },
+              "round": "Final"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
             {
               "seedA": 3,
               "teamA": "Booty Eaters",
@@ -1780,9 +1904,9 @@
           ]
         }
       ],
-      "champion": null,
-      "runner_up": null,
-      "third_place": "Medve-W"
+      "champion": "Bhuvanesh",
+      "runner_up": "Avi",
+      "third_place": "Sahith"
     },
     "consolation": {
       "bracketType": "consolation",
@@ -1941,9 +2065,9 @@
           ]
         }
       ],
-      "champion": "Laughing Stocks",
-      "runner_up": "Jahmyrical makers",
-      "third_place": "Amon Drugs"
+      "champion": "Avi",
+      "runner_up": "Ameya",
+      "third_place": "Tanvir"
     },
     "consolation": {
       "bracketType": "consolation",
