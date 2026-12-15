@@ -1856,5 +1856,163 @@
       "https://fantasy.nfl.com/league/2074621/history/2024/standings?historyStandingsType=final"
     ],
     "notes": "auto-generated from week jsons; seeds from regular_order (wins->PF) or avg_finishes.json when available; ground truth for 2020/2022 overridden"
+  },
+  {
+    "year": 2025,
+    "regular_order": {
+      "Ameya": 1,
+      "Krishna": 2,
+      "Avi": 3,
+      "Tanvir": 4,
+      "Bhuvanesh": 5,
+      "Sahith": 6,
+      "Vishal": 7,
+      "Rajat": 8,
+      "Rishab": 9,
+      "Karthik": 10
+    },
+    "championship": {
+      "bracketType": "championship",
+      "rounds": [
+        {
+          "roundName": "Semifinal",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": 1,
+              "teamA": "Jahmyrical makers",
+              "ownerA": "Ameya",
+              "scoreA": 104.1,
+              "seedB": 4,
+              "teamB": "Amon Drugs",
+              "ownerB": "Tanvir",
+              "scoreB": 90.12,
+              "winner": "Jahmyrical makers",
+              "round": "Semifinal"
+            },
+            {
+              "seedA": 2,
+              "teamA": "Papa Jonathan\u2019s",
+              "ownerA": "Krishna",
+              "scoreA": 106.28,
+              "seedB": 3,
+              "teamB": "Laughing Stocks",
+              "ownerB": "Avi",
+              "scoreB": 167.0,
+              "winner": "Laughing Stocks",
+              "round": "Semifinal"
+            }
+          ]
+        },
+        {
+          "roundName": "Championship",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 1,
+              "teamA": "Jahmyrical makers",
+              "ownerA": "Ameya",
+              "scoreA": 80.0,
+              "seedB": 3,
+              "teamB": "Laughing Stocks",
+              "ownerB": "Avi",
+              "scoreB": 178.04,
+              "winner": "Laughing Stocks",
+              "round": "Championship"
+            }
+          ]
+        },
+        {
+          "roundName": "3rd Place",
+          "round": 2,
+          "matchups": [
+            {
+              "seedA": 4,
+              "teamA": "Amon Drugs",
+              "ownerA": "Tanvir",
+              "scoreA": 121.18,
+              "seedB": 2,
+              "teamB": "Papa Jonathan\u2019s",
+              "ownerB": "Krishna",
+              "scoreB": 97.98,
+              "winner": "Amon Drugs",
+              "round": "3rd Place"
+            }
+          ]
+        }
+      ],
+      "champion": "Laughing Stocks",
+      "runner_up": "Jahmyrical makers",
+      "third_place": "Amon Drugs"
+    },
+    "consolation": {
+      "bracketType": "consolation",
+      "rounds": [
+        {
+          "roundName": "Week 16 Consolation",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": 10,
+              "teamA": "Jax Off Dart",
+              "ownerA": "Karthik",
+              "scoreA": 110.28,
+              "seedB": 7,
+              "teamB": "Dolphin Divers",
+              "ownerB": "Vishal",
+              "scoreB": 101.92,
+              "winner": "Jax Off Dart",
+              "round": "Week 16 Consolation"
+            },
+            {
+              "seedA": 9,
+              "teamA": "",
+              "ownerA": "Rishab",
+              "scoreA": 174.4,
+              "seedB": 8,
+              "teamB": "JayDen of Thieves",
+              "ownerB": "Rajat",
+              "scoreB": 122.16,
+              "winner": "",
+              "round": "Week 16 Consolation"
+            }
+          ]
+        },
+        {
+          "roundName": "Week 17 Consolation",
+          "round": 1,
+          "matchups": [
+            {
+              "seedA": 7,
+              "teamA": "Dolphin Divers",
+              "ownerA": "Vishal",
+              "scoreA": 106.88,
+              "seedB": 8,
+              "teamB": "JayDen of Thieves",
+              "ownerB": "Rajat",
+              "scoreB": 95.52,
+              "winner": "Dolphin Divers",
+              "round": "Week 17 Consolation"
+            },
+            {
+              "seedA": 10,
+              "teamA": "Jax Off Dart",
+              "ownerA": "Karthik",
+              "scoreA": 51.46,
+              "seedB": 9,
+              "teamB": "",
+              "ownerB": "Rishab",
+              "scoreB": 126.72,
+              "winner": "",
+              "round": "Week 17 Consolation"
+            }
+          ]
+        }
+      ]
+    },
+    "source_urls": [
+      "https://sleeper.com/leagues/1259726899010080768"
+    ],
+    "notes": "Backfilled from 2025/almanac.json brackets and 2025 week 16-17 scores; seeds from final regular-season standings"
   }
 ]
